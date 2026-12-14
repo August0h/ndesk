@@ -72,7 +72,7 @@ jobs:
     name: Security Scan
     runs-on: ubuntu-24.04
     container:
-      image: ruby:3.4.8-slim
+      image: ruby:3.4.13-slim
     steps:
       - name: Install system dependencies
         run: |
@@ -107,7 +107,7 @@ jobs:
       matrix:
         shard: [1, 2, 3, 4, 5]
     container:
-      image: ruby:3.4.8-slim
+      image: ruby:3.4.13-slim
     services:
       postgresql:
         image: postgres:17-alpine
@@ -191,7 +191,7 @@ jobs:
     name: Minitest
     runs-on: ubuntu-24.04
     container:
-      image: ruby:3.4.8-slim
+      image: ruby:3.4.13-slim
     services:
       postgresql:
         image: postgres:17-alpine
